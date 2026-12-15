@@ -1,4 +1,5 @@
-baseurl: "/"
+baseurl: ""
+url: "https://empower-artificial-intelligence.github.io"
 permalink: pretty
 title: 'Jekyll Serif'
 
