@@ -12,10 +12,10 @@ logo:
   desktop_width: "32px"
 
 home: 
-  limit_services: 6
+  limit_vacancies: 6
 
 collections:
-  services:
+  vacancies:
     output: true
     sort_by: weight
   team:
@@ -26,7 +26,7 @@ defaults:
       path: ""
       type: "vacancies"
     values:
-      layout: "service"
+      layout: "vacancy"
   - scope:
       path: ""
       type: "team"
