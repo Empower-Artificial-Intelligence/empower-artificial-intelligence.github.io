@@ -9,7 +9,7 @@ logo:
   mobile_width: "32px"
   desktop: "images/logo/M_AI_logo_64.png"
   desktop_height: "32px"
-  desktop_width: "128px"
+  desktop_width: "32px"
 
 home: 
   limit_services: 6
