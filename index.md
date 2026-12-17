@@ -2,7 +2,7 @@
 title: eMpower AI
 layout: home
 description: eMpower AI 
-intro_image: "images/logo/M_AI_logo_192.png"
+intro_image: "images/logo/M_AI_logo_512.png"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
 show_call_box: true
